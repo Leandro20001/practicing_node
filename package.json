@@ -1,0 +1,15 @@
+{
+  "name": "pw",
+  "version": "1.0.0",
+  "description": "testando",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Leandro F.",
+  "license": "ISC",
+  "dependencies": {
+    "fs": "^0.0.1-security"
+  }
+}
